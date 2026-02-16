@@ -1,0 +1,2 @@
+# StudManagement
+Student Management System
